@@ -1,0 +1,7 @@
+{
+  "name": "Bika - Premium Modest Fashion",
+  "description": "An elegant, high-end e-commerce experience for premium women's modest clothing featuring an AI-powered styling consultant and virtual try-on.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
